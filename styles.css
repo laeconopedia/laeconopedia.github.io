@@ -1,0 +1,237 @@
+@font-face {
+    font-family: "Bebas Neue";
+    src: url("data/BebasNeue-Regular.ttf") format('truetype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Roboto";
+    src: url("data/Roboto-VariableFont_wdth\,wght.ttf") format('truetype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Kollektif";
+    src: url("data/Kollektif-Bold.ttf") format('truetype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+
+body {
+    background-color: #f9f9f9;
+    margin: 0;
+}
+#app{
+    display: grid;
+    grid-template-columns: 3fr 1fr;
+    grid-template-rows: auto 1fr;
+    min-height: 100vh;
+    padding: 30px;
+}
+
+#ttlcont {
+    grid-column: 1 / 3;
+    text-align: center;
+}
+
+#news {
+    grid-template-columns: 1fr 1fr;
+    grid-column: 1;
+    padding: 20px;
+    display: grid;
+    margin-left: 70px;
+
+}
+
+#inf {
+    background-color: #fff;
+    border: 2px dashed #aaa;
+    grid-column: 2;
+    padding: 30px;
+    margin-top: 30px;
+    margin-bottom: 30px;
+    border-radius: 10px;
+    font-family: "Roboto";
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.1);
+}
+
+#title{
+    font-size:1000%;
+    font-family:"Bebas Neue";
+    height:150px;
+}
+
+.boxes{
+    background-color: #fff;
+    height: 20vw;
+    margin: 10px;
+    border-radius: 10px;
+    border: 2px dashed #aaa;
+    padding: 10px;
+    text-decoration: none;
+    box-shadow: 4px 4px 15px 0px rgba(0, 0, 0, 0.1);
+    transition: box-shadow 0.3s ease;
+}
+.boxes:hover{
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.4);
+}
+
+.bxttl{
+    color: #333;
+    font-size: 300%;
+    font-family: "Kollektif";
+    padding: 10px;
+    height: 20px;
+    display:flex;
+    justify-content: center;
+}
+
+hr{
+    border: none;
+    border-top: 3px dashed #888;
+    width:80%;
+}
+
+.bxsttl{
+    color: #333;
+    font-size: 125%;
+    font-family: "Roboto";
+    display:flex;
+    justify-content: center;
+    padding: 0 10%;
+}
+
+ul{
+    text-decoration: none;
+    list-style-type: none;
+}
+
+.dates{
+    text-decoration: underline;
+    text-decoration-style: dashed ;
+    text-underline-offset: 3px;
+    color: #000;
+}
+.dates:hover{
+    color:#888;
+}
+
+ul li{
+    padding-bottom: 7px;
+}
+
+#nvttl{
+    color:#333;
+    padding-bottom: 30px;
+    font-size: 29px;
+    height: 0px;
+}
+
+nav{
+    border: 2px dashed #ccc;
+    border-radius: 10px;
+    padding: 30px;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    
+}
+
+footer{
+    background-color: #444;
+    width: 100%;
+    height: 10vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: "Kollektif";
+    font-size: 30px;
+    color: #ccc;
+}
+.calcInp{
+    border: 2px dashed #ccc;
+    width: calc(100% - 40px);
+    margin: 10px 20px;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-sizing: border-box;
+    border-radius: 5px;
+    display: flex;
+    justify-content: space-between;
+    padding-right: 10px;
+    padding-left: 20px;
+}
+input{
+    border: 2px dashed grey;
+    border-radius: 10px;
+    height: 30px;
+    flex:1;
+    max-width: 45%;
+}
+
+#calc{
+    border: 2px dashed #ccc;
+    margin-top: 10%;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.result{
+    background-color: #000;
+    color: #fff;
+    height: 40px;
+    text-align: center;
+    flex:1;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: "Roboto";
+    font-weight: 1000;
+    pointer-events: none;
+}
+
+.calcRes{
+    width: 50%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 0 90px;
+}
+.calcRes p:first-child {
+    width: 50%;
+}
+
+#bttn{
+    background-color: #555;
+    border: none;
+    width: 200px;
+    height: 50px;
+    border-radius: 10px;
+    font-size: larger;
+    color: #ddd;
+    font-family: "Kollektif";
+    box-shadow: 4px 4px 15px 0px rgba(0, 0, 0, 0.1);
+    cursor: pointer;
+}
+#bttn:hover{
+    box-shadow: 4px 4px 15px 0px rgba(0, 0, 0, 0.4);
+}
+
+input[type="number"] {
+    -moz-appearance: textfield;
+    appearance: textfield;
+}
+
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
