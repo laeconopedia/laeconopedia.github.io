@@ -235,7 +235,3 @@ input[type="number"]::-webkit-outer-spin-button {
     -webkit-appearance: none;
     margin: 0;
 }
-
-input:hover{
-    box-shadow: 4px 4px 15px 0px rgba(0, 0, 0, 0.2);
-}
